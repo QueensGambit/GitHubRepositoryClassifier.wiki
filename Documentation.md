@@ -1,1 +1,1 @@
-# [Click me for the documentation](http://htmlpreview.github.com/?)
+# [Click me for the documentation](http://htmlpreview.github.com/?https://github.com/QueensGambit/GitHubRepositoryClassifier/tree/master/html/index.html)
